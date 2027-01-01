@@ -5,6 +5,7 @@
 각 도구는 자체 참고용 사전 점검·계산 도구이며 법률 자문·공식 심의/인증 대행이 아닙니다.
 
 - 허브: https://big140730.github.io/b2b-tools/
+- 소개 파트너 안내(0원 선비용 · 실입금 기준 15~20% · 익월 10일 정산) — https://big140730.github.io/b2b-tools/partner/
 - 문의: big140730@gmail.com
 
 ## 화장품·건기식 광고 (애드체크 AdCheck)
