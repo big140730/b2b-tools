@@ -3,10 +3,16 @@
 4개 B2B 실무 축(애드체크 · 정보보호 공시 · 국가 R&D · 한글 PDF/UA)의 무료 실무 도구, 실무 가이드 4편, 1장 체크리스트 PDF, 무료 엑셀 템플릿(.xlsx)을 한곳에 모은 통합 포털.
 무료 도구 12개는 로그인 없이 브라우저 전용으로 동작하며 입력 내용을 서버로 전송하지 않습니다. 1장 PDF 4종과 엑셀 템플릿(.xlsx) 4종은 내려받아 쓰는 파일이고, 실무 가이드 4편은 각 영역의 공개 기준·절차를 정리한 읽기 자료입니다.
 각 도구는 자체 참고용 사전 점검·계산 도구이며 법률 자문·공식 심의/인증 대행이 아닙니다.
+4대 B2B 통합 1장 포트폴리오 PDF는 원본과 PDF/UA-1 접근성 태그본 두 가지로 내려받을 수 있습니다.
 
 - 허브: https://big140730.github.io/b2b-tools/
 - 소개 파트너 안내(0원 선비용 · 실입금 기준 15~20% · 익월 10일 정산) — https://big140730.github.io/b2b-tools/partner/
 - 문의: big140730@gmail.com
+
+## 통합 포트폴리오 (1장 PDF)
+
+- 4대 B2B 통합 1장 포트폴리오 (A4 1쪽, 원본) — https://big140730.github.io/b2b-tools/assets/2027_b2b_portfolio_onepager.pdf
+- 위 1장의 PDF/UA-1 접근성 태그본 (veraPDF 1.30.4 ua1 규칙 106/106 PASS · 실패 0 · 200 dpi 픽셀 차이 0.0 · 스크린리더 실기 미검증) — https://big140730.github.io/b2b-tools/assets/2027_b2b_portfolio_onepager_ua1.pdf
 
 ## 화장품·건기식 광고 (애드체크 AdCheck)
 - 애드체크 AdCheck 공식 1페이지 — https://big140730.github.io/adcheck/
