@@ -1,7 +1,7 @@
-# B2B 실무 도구 허브 — 무료 실무 도구·체크리스트 21
+# B2B 실무 도구 허브 — 무료 도구·체크리스트·엑셀 템플릿 25
 
-4개 B2B 실무 축(애드체크 · 정보보호 공시 · 국가 R&D · 한글 PDF/UA)의 무료 실무 도구와 1장 체크리스트 PDF를 한곳에 모은 통합 포털.
-모든 무료 도구는 로그인 없이 브라우저 전용으로 동작하며 입력 내용을 서버로 전송하지 않습니다.
+4개 B2B 실무 축(애드체크 · 정보보호 공시 · 국가 R&D · 한글 PDF/UA)의 무료 실무 도구, 1장 체크리스트 PDF, 무료 엑셀 템플릿(.xlsx)을 한곳에 모은 통합 포털.
+무료 도구 12개는 로그인 없이 브라우저 전용으로 동작하며 입력 내용을 서버로 전송하지 않습니다. 1장 PDF 4종과 엑셀 템플릿(.xlsx) 4종은 내려받아 쓰는 파일입니다.
 각 도구는 자체 참고용 사전 점검·계산 도구이며 법률 자문·공식 심의/인증 대행이 아닙니다.
 
 - 허브: https://big140730.github.io/b2b-tools/
@@ -14,6 +14,7 @@
 - 위험표현 30선 사전·대체문구 검색기 — https://big140730.github.io/adcheck/dict/
 - 대행사·브랜드 월간 리테이너 견적 계산기 — https://big140730.github.io/adcheck/calc/
 - 임원 보고·공유용 체크리스트 1장 (PDF) — https://big140730.github.io/adcheck/assets/2027_adcheck_compliance_checklist.pdf
+- 출고 전 광고 검수 대장 엑셀 템플릿 (.xlsx) — https://big140730.github.io/adcheck/assets/2027_adcheck_audit_sheet.xlsx
 - 크몽 #1026136 — AI 광고 식약처 규제 전수점검 — https://kmong.com/gig/1026136
 
 ## 정보보호 공시 (정보보호공시 준비팩 · 컴퍼니(jun))
@@ -22,6 +23,7 @@
 - 임원 보고·예산 품의 메일 30초 생성기 — https://big140730.github.io/infosec-check/memo/
 - 6/30 역산 준비 일정·.ics 캘린더 생성기 — https://big140730.github.io/infosec-check/timeline/
 - 임원 보고용 체크리스트 1장 (PDF) — https://big140730.github.io/infosec-check/assets/2027_infosec_executive_checklist.pdf
+- 공시 산정근거·대사표 엑셀 템플릿 (.xlsx) — https://big140730.github.io/infosec-check/assets/2027_infosec_reconciliation_template.xlsx
 
 ## 국가 R&D (국가R&D 연구비 점검 · 컴퍼니(jun))
 - 국가 R&D 연구비 불인정 위험 점검 공식 1페이지 — https://big140730.github.io/rnd-check/
@@ -29,9 +31,11 @@
 - 내부 보고·품의 메일 30초 생성기 — https://big140730.github.io/rnd-check/memo/
 - 비목별 증빙 체크·파일명 사전 점검기 — https://big140730.github.io/rnd-check/evidence/
 - 불인정 위험 체크리스트 1장 (PDF) — https://big140730.github.io/rnd-check/assets/2027_rnd_disallowance_checklist.pdf
+- 연구비 집행·증빙 대사표 엑셀 템플릿 (.xlsx) — https://big140730.github.io/rnd-check/assets/2027_rnd_evidence_tracker.xlsx
 
 ## 한글 PDF/UA (한글 PDF/UA 문서공장)
 - 한글 PDF/UA 문서공장 공식 1페이지 — https://big140730.github.io/pdf-ua-check/
 - PDF 접근성 위험도 30초 셀프체크 (5문항) — https://big140730.github.io/pdf-ua-check/#check
 - 변환 견적·납기 계산기 — https://big140730.github.io/pdf-ua-check/calc/
 - 임원 보고용 체크리스트 1장 (PDF) — https://big140730.github.io/pdf-ua-check/assets/2027_pdf_ua_executive_checklist.pdf
+- 접근성 검수·보정 대장 엑셀 템플릿 (.xlsx) — https://big140730.github.io/pdf-ua-check/assets/2027_pdf_ua_qa_tracker.xlsx
